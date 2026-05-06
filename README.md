@@ -1,16 +1,17 @@
-## Hi there 👋
+# Emma Hartwell — Garden Writer
 
-<!--
-**emmahartwell/emmahartwell** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hi, I'm Emma — a garden writer living in Asheville, North Carolina (zone 7a). I started **[Your Flowers Guide](https://yourflowersguide.com/)** because most flower content online is either Pinterest fluff or scientific overload.
 
-Here are some ideas to get you started:
+## What I write about
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌹 Rose varieties and care (especially David Austin roses)
+- 💜 Lavender growing — what actually works in zone 7a clay soil
+- 💙 Blue flowers — the genuinely blue ones, not the marketing kind
+- 🗓️ [Flower bloom calendar](https://yourflowersguide.com/bloom-calendar-and-flower-directory/) — updated monthly from my own garden
+- 🌸 [80+ flower types](https://yourflowersguide.com/types-of-flowers/) with detailed care guides
+
+## Find me
+
+📍 Asheville, NC — USDA Zone 7a  
+🌐 **[yourflowersguide.com](https://yourflowersguide.com/)**  
+✍️ Garden writer & editor at Your Flowers Guide
